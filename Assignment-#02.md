@@ -5,8 +5,14 @@
 
 
 
+
+
+
 # 2. 피보트 테이블
 ![SmartSelectImage_2022-09-13-18-57-35 (2)](https://user-images.githubusercontent.com/112881831/189929849-78986079-5093-4c42-80be-13547c91aad4.png)
+
+
+
 
 
 
@@ -17,8 +23,14 @@
 
 
 
+
+
+
 # 4. 데이터 결합
 ![SmartSelectImage_2022-09-13-21-38-43 (2)](https://user-images.githubusercontent.com/112881831/189930279-d83760db-b543-4a69-94f0-6118c85f0338.png)
+
+
+
 
 
 
@@ -30,9 +42,24 @@
 
 
 
+# 6. 데이터 불러오기
+![SmartSelectImage_2022-09-13-22-32-51](https://user-images.githubusercontent.com/112881831/189930490-47b90fd0-722c-495b-a1f5-344a649b409f.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 # 완성
-![SmartSelectImage_2022-09-13-22-32-51](https://user-images.githubusercontent.com/112881831/189930490-47b90fd0-722c-495b-a1f5-344a649b409f.png)
-
 ![SmartSelectImage_2022-09-13-23-21-30 (2)](https://user-images.githubusercontent.com/112881831/189930541-a31b0070-bad1-423b-b923-f78aa09459b5.png)
+
+![SmartSelectImage_2022-09-13-23-21-54](https://user-images.githubusercontent.com/112881831/189931070-a8bad4f2-ccd2-4ee2-b7ad-89020abe1e85.png)
