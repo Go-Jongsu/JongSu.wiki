@@ -1,1 +1,1 @@
-Welcome to the JongSu wiki!
+# Welcome to the JongSu wiki!
